@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Accessibility | City of Williams, Arizona</title>
+  <meta name="description" content="The City of Williams is committed to digital accessibility for all residents and visitors, following WCAG 2.1 Level AA and ADA Title II.">
+  <meta name="theme-color" content="#1c3a29">
+  <link rel="icon" href="images/seal.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Zilla+Slab:wght@600;700&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <div class="alert-bar" role="region" aria-label="City announcement" data-alert-id="winter-2026">
+    <div class="container">
+      <span aria-hidden="true">❄</span>
+      <p style="margin:0">Winter weather: check road conditions before traveling. <a href="https://az511.gov">AZ 511 road info</a></p>
+      <button class="alert-bar__close" type="button" aria-label="Dismiss announcement">×</button>
+    </div>
+  </div>
+
+  <div class="utility" role="region" aria-label="City Hall contact and quick links">
+    <div class="container">
+      <span>City Hall: <a href="tel:+19286354451">(928) 635-4451</a> · Mon–Fri, 8am–5pm</span>
+      <ul aria-label="Utility links">
+        <li><a href="services.html#pay">Pay a Bill</a></li>
+        <li><a href="government.html#meetings">Agendas &amp; Minutes</a></li>
+        <li><a href="contact.html#jobs">Jobs</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html">
+        <img class="brand__seal" src="images/seal.svg" alt="" width="52" height="52">
+        <span class="brand__text">
+          <span class="brand__small">City of</span>
+          <span class="brand__name">Williams</span>
+          <span class="brand__tag">Gateway to the Grand Canyon</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span class="nav-toggle__bars" aria-hidden="true"></span> Menu
+      </button>
+
+      <nav id="primary-nav" class="primary-nav" aria-label="Main">
+        <ul>
+          <li class="has-submenu">
+            <button class="submenu-toggle" type="button" aria-expanded="false" aria-controls="sub-gov">Government</button>
+            <ul class="submenu" id="sub-gov">
+              <li><a href="government.html#council">Mayor &amp; City Council</a></li>
+              <li><a href="government.html#meetings">Agendas &amp; Minutes</a></li>
+              <li><a href="government.html#manager">City Manager</a></li>
+              <li><a href="government.html#clerk">City Clerk &amp; Records</a></li>
+              <li><a href="government.html#boards">Boards &amp; Commissions</a></li>
+              <li><a href="government.html#budget">Budget &amp; Finance</a></li>
+            </ul>
+          </li>
+          <li class="has-submenu">
+            <button class="submenu-toggle" type="button" aria-expanded="false" aria-controls="sub-svc">Departments</button>
+            <ul class="submenu" id="sub-svc">
+              <li><a href="services.html#police">Police</a></li>
+              <li><a href="services.html#fire">Fire</a></li>
+              <li><a href="services.html#utilities">Water, Sewer &amp; Trash</a></li>
+              <li><a href="services.html#public-works">Public Works &amp; Streets</a></li>
+              <li><a href="services.html#planning">Planning &amp; Building</a></li>
+              <li><a href="services.html#parks">Parks &amp; Recreation</a></li>
+              <li><a href="services.html#court">Municipal Court</a></li>
+              <li><a href="services.html#library">Public Library</a></li>
+            </ul>
+          </li>
+          <li class="has-submenu">
+            <button class="submenu-toggle" type="button" aria-expanded="false" aria-controls="sub-res">Residents</button>
+            <ul class="submenu" id="sub-res">
+              <li><a href="services.html#pay">Pay a Bill</a></li>
+              <li><a href="services.html#utilities">Start / Stop Service</a></li>
+              <li><a href="services.html#planning">Permits &amp; Licenses</a></li>
+              <li><a href="contact.html#report">Report a Concern</a></li>
+              <li><a href="index.html#news">News &amp; Notices</a></li>
+            </ul>
+          </li>
+          <li><a href="visitors.html">Visit Williams</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li class="nav-cta"><a href="services.html#pay">Pay Online</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <div class="route-strip" aria-hidden="true"></div>
+
+  <main id="main" tabindex="-1">
+<section class="page-hero">
+  <div class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li><a href="index.html">Home</a></li><li><span aria-current="page">Accessibility</span></li></ol></nav>
+    <h1>Accessibility Statement</h1>
+    <p>Everyone should be able to use city services online.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container" style="max-width:800px">
+    <h2>Our commitment</h2>
+    <p>The City of Williams is committed to making this website accessible to people with disabilities, in line with Title II of the Americans with Disabilities Act. This site is designed to meet the Web Content Accessibility Guidelines (WCAG) 2.1, Level AA.</p>
+    <h2>Features of this site</h2>
+    <ul>
+      <li>Works with screen readers, keyboard-only navigation, and voice control</li>
+      <li>A “Skip to main content” link on every page</li>
+      <li>Text and background colors that meet contrast requirements</li>
+      <li>Text that can be resized to 200% without loss of content</li>
+      <li>Layouts that adapt to phones, tablets, and desktops</li>
+      <li>Respects your device’s “reduce motion” setting</li>
+    </ul>
+    <h2>Documents</h2>
+    <p>We are working to make all PDF documents accessible. If you cannot access a document, we will provide it in an alternate format at no cost.</p>
+    <h2>Need help or found a barrier?</h2>
+    <p>Contact the ADA Coordinator at City Hall, <a href="tel:+19286354451">(928) 635-4451</a>, or use our <a href="contact.html">contact form</a> and choose “Website accessibility.” Please tell us the page and the problem, and we will respond within five business days.</p>
+    <h2 id="privacy">Privacy</h2>
+    <p>This website does not sell personal information. Information you submit through forms is used only to respond to your request and may be subject to Arizona public records law.</p>
+  </div>
+</section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">
+            <img src="images/seal.svg" alt="" width="64" height="64">
+            <span class="brand__text">
+              <span class="brand__small" style="color:#e0b25a">City of</span>
+              <span class="brand__name">Williams</span>
+            </span>
+          </div>
+          <address style="font-style:normal">
+            City Hall<br>
+            113 S. 1st Street<br>
+            Williams, AZ 86046<br>
+            <a href="tel:+19286354451">(928) 635-4451</a>
+          </address>
+          <div class="social">
+            <a href="https://www.facebook.com/" aria-label="City of Williams on Facebook">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 8h3V4h-3c-2.8 0-4 1.7-4 4.3V10H7v4h3v8h4v-8h3l1-4h-4V8.6c0-.4.3-.6.6-.6z"/></svg>
+            </a>
+            <a href="https://www.instagram.com/" aria-label="City of Williams on Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+            </a>
+            <a href="https://www.youtube.com/" aria-label="City council meetings on YouTube">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 8.2a3 3 0 0 0-2.1-2.1C18 5.6 12 5.6 12 5.6s-6 0-7.9.5A3 3 0 0 0 2 8.2 31 31 0 0 0 1.6 12 31 31 0 0 0 2 15.8a3 3 0 0 0 2.1 2.1c1.9.5 7.9.5 7.9.5s6 0 7.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .4-3.8 31 31 0 0 0-.4-3.8zM10 15V9l5.2 3z"/></svg>
+            </a>
+          </div>
+        </div>
+        <nav aria-labelledby="f-gov">
+          <h2 id="f-gov">Government</h2>
+          <ul>
+            <li><a href="government.html#council">City Council</a></li>
+            <li><a href="government.html#meetings">Agendas &amp; Minutes</a></li>
+            <li><a href="government.html#clerk">Public Records</a></li>
+            <li><a href="government.html#budget">Budget</a></li>
+          </ul>
+        </nav>
+        <nav aria-labelledby="f-svc">
+          <h2 id="f-svc">Services</h2>
+          <ul>
+            <li><a href="services.html#pay">Pay a Bill</a></li>
+            <li><a href="services.html#utilities">Utilities</a></li>
+            <li><a href="services.html#planning">Permits</a></li>
+            <li><a href="services.html#police">Police</a></li>
+          </ul>
+        </nav>
+        <nav aria-labelledby="f-visit">
+          <h2 id="f-visit">Visitors</h2>
+          <ul>
+            <li><a href="visitors.html">Things to Do</a></li>
+            <li><a href="visitors.html#route66">Historic Route 66</a></li>
+            <li><a href="visitors.html#grand-canyon">Grand Canyon</a></li>
+            <li><a href="visitors.html#visitor-center">Visitor Center</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <p style="margin:0">© <span id="year">2026</span> City of Williams, Arizona</p>
+        <ul aria-label="Legal">
+          <li><a href="accessibility.html">Accessibility</a></li>
+          <li><a href="accessibility.html#privacy">Privacy</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

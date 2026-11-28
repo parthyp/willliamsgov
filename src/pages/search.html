@@ -1,0 +1,62 @@
+---
+title: Search
+description: Search the City of Williams website.
+---
+<section class="page-hero">
+  <div class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li><a href="index.html">Home</a></li><li><span aria-current="page">Search</span></li></ol></nav>
+    <h1>Search</h1>
+  </div>
+</section>
+<section class="section">
+  <div class="container" style="max-width:800px">
+    <form class="hero-search" role="search" action="search.html" method="get" style="margin-top:0">
+      <label for="q">Search city services</label>
+      <div class="hero-search__row" style="border:2px solid #8a8073">
+        <input id="q" name="q" type="search">
+        <button class="btn btn--primary" type="submit">Search</button>
+      </div>
+    </form>
+    <h2 id="results-title" style="margin-top:32px" aria-live="polite">Results</h2>
+    <ul id="results" class="events" aria-labelledby="results-title"></ul>
+  </div>
+</section>
+<script>
+(function () {
+  var index = [
+    ["Pay a Bill", "services.html#pay", "water sewer trash utility bill payment online court fine"],
+    ["Agendas & Minutes", "government.html#meetings", "council meeting agenda minutes open meeting"],
+    ["Mayor & City Council", "government.html#council", "mayor council elected officials"],
+    ["City Clerk & Records", "government.html#clerk", "public records request election business license clerk"],
+    ["Budget & Finance", "government.html#budget", "budget finance taxes"],
+    ["Boards & Commissions", "government.html#boards", "planning zoning historic preservation board volunteer"],
+    ["Police Department", "services.html#police", "police emergency non-emergency records"],
+    ["Fire Department", "services.html#fire", "fire ems burn permit wildfire"],
+    ["Water, Sewer & Trash", "services.html#utilities", "water sewer trash start stop service utilities"],
+    ["Public Works & Streets", "services.html#public-works", "streets pothole snow removal plow streetlight"],
+    ["Planning & Building", "services.html#planning", "permits building zoning inspection"],
+    ["Parks & Recreation", "services.html#parks", "parks pool cataract lake recreation pavilion"],
+    ["Municipal Court", "services.html#court", "court citation ticket fine"],
+    ["Public Library", "services.html#library", "library books catalog"],
+    ["Visit Williams", "visitors.html", "tourism visit things to do route 66 grand canyon railway"],
+    ["Contact & Report a Concern", "contact.html#report", "contact report concern complaint phone address"],
+    ["Employment", "contact.html#jobs", "jobs employment careers"],
+    ["Accessibility", "accessibility.html", "accessibility ada"]
+  ];
+  var q = (new URLSearchParams(location.search).get("q") || "").trim();
+  var input = document.getElementById("q"); input.value = q;
+  var list = document.getElementById("results"), title = document.getElementById("results-title");
+  if (!q) { title.textContent = "Enter a search term above"; return; }
+  var terms = q.toLowerCase().split(/\s+/);
+  var hits = index.filter(function (r) {
+    var hay = (r[0] + " " + r[2]).toLowerCase();
+    return terms.some(function (t) { return hay.indexOf(t) > -1; });
+  });
+  title.textContent = hits.length + " result" + (hits.length === 1 ? "" : "s") + " for “" + q + "”";
+  hits.forEach(function (r) {
+    var li = document.createElement("li"); li.className = "event"; li.style.gridTemplateColumns = "1fr";
+    var a = document.createElement("a"); a.href = r[1]; a.textContent = r[0];
+    var h = document.createElement("h3"); h.appendChild(a); li.appendChild(h); list.appendChild(li);
+  });
+})();
+</script>

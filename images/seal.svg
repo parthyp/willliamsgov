@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="City of Williams emblem">
+  <circle cx="60" cy="60" r="58" fill="#1c3a29"/>
+  <circle cx="60" cy="60" r="52" fill="none" stroke="#e0b25a" stroke-width="2"/>
+  <circle cx="60" cy="60" r="40" fill="#f4ecdc"/>
+  <clipPath id="c"><circle cx="60" cy="60" r="40"/></clipPath>
+  <g clip-path="url(#c)">
+    <rect x="0" y="0" width="120" height="120" fill="#f4ecdc"/>
+    <circle cx="78" cy="46" r="8" fill="#e0b25a"/>
+    <path d="M14 84 L46 44 L60 58 L72 46 L106 84 Z" fill="#9a3f1a"/>
+    <path d="M46 44 L52 52 L48 51 L44 55 L40 52 Z" fill="#f4ecdc"/>
+    <g fill="#24503a">
+      <path d="M30 92 l8-22 l8 22z M34 80 l4-14 l4 14z"/>
+      <path d="M78 94 l9-26 l9 26z M82 80 l5-16 l5 16z"/>
+      <path d="M52 96 l6-16 l6 16z"/>
+    </g>
+    <rect x="0" y="92" width="120" height="30" fill="#14291d"/>
+    <rect x="0" y="95" width="120" height="2" fill="#e0b25a"/>
+  </g>
+  <defs><path id="arc" d="M22 60 A38 38 0 0 1 98 60"/><path id="arc2" d="M18 64 A42 42 0 0 0 102 64"/></defs>
+  <text font-family="Georgia, serif" font-size="9.5" font-weight="700" letter-spacing="2" fill="#f4ecdc"><textPath href="#arc" startOffset="50%" text-anchor="middle" dy="-4">· WILLIAMS ·</textPath></text>
+  <text font-family="Georgia, serif" font-size="8" font-weight="700" letter-spacing="1.5" fill="#e0b25a"><textPath href="#arc2" startOffset="50%" text-anchor="middle">EST. 1881 · ARIZONA</textPath></text>
+</svg>

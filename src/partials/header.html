@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{title}} | City of Williams, Arizona</title>
+  <meta name="description" content="{{description}}">
+  <meta name="theme-color" content="#1c3a29">
+  <link rel="icon" href="images/seal.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Zilla+Slab:wght@600;700&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <div class="alert-bar" role="region" aria-label="City announcement" data-alert-id="winter-2026">
+    <div class="container">
+      <span aria-hidden="true">❄</span>
+      <p style="margin:0">Winter weather: check road conditions before traveling. <a href="https://az511.gov">AZ 511 road info</a></p>
+      <button class="alert-bar__close" type="button" aria-label="Dismiss announcement">×</button>
+    </div>
+  </div>
+
+  <div class="utility" role="region" aria-label="City Hall contact and quick links">
+    <div class="container">
+      <span>City Hall: <a href="tel:+19286354451">(928) 635-4451</a> · Mon–Fri, 8am–5pm</span>
+      <ul aria-label="Utility links">
+        <li><a href="services.html#pay">Pay a Bill</a></li>
+        <li><a href="government.html#meetings">Agendas &amp; Minutes</a></li>
+        <li><a href="contact.html#jobs">Jobs</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html">
+        <img class="brand__seal" src="images/seal.svg" alt="" width="52" height="52">
+        <span class="brand__text">
+          <span class="brand__small">City of</span>
+          <span class="brand__name">Williams</span>
+          <span class="brand__tag">Gateway to the Grand Canyon</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span class="nav-toggle__bars" aria-hidden="true"></span> Menu
+      </button>
+
+      <nav id="primary-nav" class="primary-nav" aria-label="Main">
+        <ul>
+          <li class="has-submenu">
+            <button class="submenu-toggle" type="button" aria-expanded="false" aria-controls="sub-gov">Government</button>
+            <ul class="submenu" id="sub-gov">
+              <li><a href="government.html#council">Mayor &amp; City Council</a></li>
+              <li><a href="government.html#meetings">Agendas &amp; Minutes</a></li>
+              <li><a href="government.html#manager">City Manager</a></li>
+              <li><a href="government.html#clerk">City Clerk &amp; Records</a></li>
+              <li><a href="government.html#boards">Boards &amp; Commissions</a></li>
+              <li><a href="government.html#budget">Budget &amp; Finance</a></li>
+            </ul>
+          </li>
+          <li class="has-submenu">
+            <button class="submenu-toggle" type="button" aria-expanded="false" aria-controls="sub-svc">Departments</button>
+            <ul class="submenu" id="sub-svc">
+              <li><a href="services.html#police">Police</a></li>
+              <li><a href="services.html#fire">Fire</a></li>
+              <li><a href="services.html#utilities">Water, Sewer &amp; Trash</a></li>
+              <li><a href="services.html#public-works">Public Works &amp; Streets</a></li>
+              <li><a href="services.html#planning">Planning &amp; Building</a></li>
+              <li><a href="services.html#parks">Parks &amp; Recreation</a></li>
+              <li><a href="services.html#court">Municipal Court</a></li>
+              <li><a href="services.html#library">Public Library</a></li>
+            </ul>
+          </li>
+          <li class="has-submenu">
+            <button class="submenu-toggle" type="button" aria-expanded="false" aria-controls="sub-res">Residents</button>
+            <ul class="submenu" id="sub-res">
+              <li><a href="services.html#pay">Pay a Bill</a></li>
+              <li><a href="services.html#utilities">Start / Stop Service</a></li>
+              <li><a href="services.html#planning">Permits &amp; Licenses</a></li>
+              <li><a href="contact.html#report">Report a Concern</a></li>
+              <li><a href="index.html#news">News &amp; Notices</a></li>
+            </ul>
+          </li>
+          <li><a href="visitors.html">Visit Williams</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li class="nav-cta"><a href="services.html#pay">Pay Online</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <div class="route-strip" aria-hidden="true"></div>
+
+  <main id="main" tabindex="-1">
